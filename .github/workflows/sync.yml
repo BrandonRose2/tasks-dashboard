@@ -140,7 +140,7 @@ jobs:
       - name: Deploy updated Pages portal
         if: steps.changes.outputs.changed == 'true'
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: No changes detected
         if: steps.changes.outputs.changed != 'true'
